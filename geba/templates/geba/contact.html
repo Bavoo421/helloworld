@@ -1,0 +1,59 @@
+{% extends 'geba/base.html' %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1 class="section-title mb-4">Contact Us</h1>
+    {% if messages %}
+      {% for message in messages %}
+        <div class="alert alert-success">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="metal-card p-4 h-100">
+          <h5>Send an Inquiry</h5>
+          <form method="post" novalidate>
+            {% csrf_token %}
+            <div class="mb-3">
+              <label class="form-label">{{ form.name.label }}</label>
+              {{ form.name }}
+            </div>
+            <div class="mb-3">
+              <label class="form-label">{{ form.email.label }}</label>
+              {{ form.email }}
+            </div>
+            <div class="mb-3">
+              <label class="form-label">{{ form.phone.label }}</label>
+              {{ form.phone }}
+            </div>
+            <div class="mb-3">
+              <label class="form-label">{{ form.subject.label }}</label>
+              {{ form.subject }}
+            </div>
+            <div class="mb-3">
+              <label class="form-label">{{ form.message.label }}</label>
+              {{ form.message }}
+            </div>
+            <button type="submit" class="btn btn-metal">Send Message</button>
+          </form>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="metal-card p-2">
+          <div class="ratio ratio-4x3">
+            <iframe src="{{ map_embed_src }}" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div class="metal-card p-4 mt-3">
+          <h6 class="mb-1">Reach Us</h6>
+          <p class="small mb-1">Email: <a href="mailto:{{ COMPANY.email }}">{{ COMPANY.email }}</a></p>
+          <p class="small mb-1">Tel: <a href="tel:+254721515455">{{ COMPANY.phone }}</a></p>
+          <p class="small mb-1">{{ COMPANY.location }}</p>
+          <p class="small mb-0">Workshop: {{ COMPANY.workshops }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

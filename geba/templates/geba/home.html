@@ -1,0 +1,68 @@
+{% extends 'geba/base.html' %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block content %}
+<section class="hero py-5">
+  <div class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1 class="display-5 fw-bold">Quality Works Assured,<br>Your Satisfaction is Guaranteed.</h1>
+        <p class="lead text-secondary mt-3">Kenya’s trusted partner for fabrication, engineering, and machinery solutions—delivering industrial-grade quality with innovation and reliability.</p>
+        <div class="mt-4">
+          <a href="{% url 'geba:contact' %}" class="btn btn-metal btn-lg me-2">Request a Quote</a>
+          <a href="{% url 'geba:services' %}" class="btn btn-outline-secondary btn-lg">Explore Our Services</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="metal-card p-4">
+          <h5 class="mb-3">Our Capabilities</h5>
+          <ul class="list-unstyled small mb-0">
+            <li>• Industrial and agricultural equipment</li>
+            <li>• Food processing tools</li>
+            <li>• Gym equipment manufacturing, repair, and service</li>
+            <li>• Electrical and mechanical engineering products</li>
+            <li>• Spare parts, maintenance, and installation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title mb-4">Products & Services</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="metal-card p-4 h-100">
+          <h5>Industrial & Agricultural Equipment</h5>
+          <p class="text-secondary small">Custom design and fabrication for robust field and factory use.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="metal-card p-4 h-100">
+          <h5>Food Processing Tools</h5>
+          <p class="text-secondary small">Hygienic, efficient tools tailored for processors and bakeries.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="metal-card p-4 h-100">
+          <h5>Gym Equipment</h5>
+          <p class="text-secondary small">Manufacture, repair, and servicing of professional gym equipment.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="metal-card p-4 h-100">
+          <h5>Electrical & Mechanical Products</h5>
+          <p class="text-secondary small">Precision-built mechanical systems and electrical assemblies.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="metal-card p-4 h-100">
+          <h5>Spare Parts & Maintenance</h5>
+          <p class="text-secondary small">Reliable parts supply and on-site installation services.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

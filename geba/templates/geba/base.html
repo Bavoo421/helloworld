@@ -1,0 +1,111 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ page_title|default:'Geba Fabricators' }}{% endblock %}</title>
+  <meta name="description" content="Geba Fabricators provides engineering solutions in Kenya: fabrication and machinery services, industrial equipment suppliers Kenya, gym equipment fabrication, and engineering innovation in Nairobi.">
+  <meta name="keywords" content="{{ SEO_KEYWORDS }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title|default:'Geba Fabricators' }}">
+  <meta property="og:description" content="Engineering solutions in Kenya: fabrication, machinery, and innovation.">
+  <meta property="og:url" content="/">
+  <meta property="og:site_name" content="Geba Fabricators">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1f3b73; /* deep steel blue */
+      --secondary: #6c757d; /* slate gray */
+      --accent: #8fb3ff; /* soft blue accent */
+      --metal: linear-gradient(135deg, #f0f3f6 0%, #dfe5eb 45%, #cfd6dd 55%, #e8edf2 100%);
+    }
+    body { font-family: 'Montserrat', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+    .navbar-brand { font-weight: 700; letter-spacing: .3px; }
+    .btn-metal { background: var(--primary); color: #fff; border: none; box-shadow: 0 2px 8px rgba(31,59,115,.2); }
+    .btn-metal:hover { background: #1a2f5a; color: #fff; }
+    .hero { background: var(--metal); position: relative; overflow: hidden; }
+    .hero:after { content: ""; position: absolute; inset: 0; background: radial-gradient(1000px 400px at 80% -10%, rgba(31,59,115,.18), transparent 60%); }
+    .hero .display-5 { color: #1f3b73; }
+    .section-title { color: var(--primary); font-weight: 700; }
+    .metal-card { border: 1px solid rgba(31,59,115,.08); background: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.06); border-radius: 14px; }
+    footer { background: #0f1f3a; color: #c6d4ef; }
+    .footer-link { color: #c6d4ef; text-decoration: none; }
+    .footer-link:hover { color: #fff; }
+  </style>
+  {% block extra_head %}{% endblock %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Geba Fabricators, Innovators & Engineering Ltd",
+    "url": "/",
+    "email": "mailto:{{ COMPANY.email }}",
+    "telephone": "+254721515455",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nairobi",
+      "addressRegion": "KE",
+      "streetAddress": "MAPA House, Kiambu Town"
+    }
+  }
+  </script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="/">Geba Fabricators</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:about' %}">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:services' %}">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:projects' %}">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:csr' %}">CSR</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:environment_safety' %}">Environment & Safety</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:team' %}">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'geba:contact' %}">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-metal" href="{% url 'geba:contact' %}">Request a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+  {% block content %}{% endblock %}
+</main>
+
+<footer class="py-5 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h5>Geba Fabricators, Innovators & Engineering Ltd</h5>
+        <p class="mb-1">Email: <a class="footer-link" href="mailto:{{ COMPANY.email }}">{{ COMPANY.email }}</a></p>
+        <p class="mb-1">Tel: <a class="footer-link" href="tel:+254721515455">{{ COMPANY.phone }}</a></p>
+        <p class="mb-0">{{ COMPANY.location }}</p>
+        <p class="mb-0">Workshop: {{ COMPANY.workshops }}</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <a class="footer-link me-3" href="{% url 'geba:services' %}">Explore Our Services</a>
+        <a class="footer-link me-3" href="{% url 'geba:projects' %}">Our Projects</a>
+        <a class="btn btn-metal" href="{% url 'geba:contact' %}">Contact Us</a>
+      </div>
+    </div>
+    <hr class="my-4 border-secondary">
+    <div class="small">© <span id="year"></span> Geba Fabricators. All rights reserved.</div>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear().toString();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>

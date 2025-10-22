@@ -19,8 +19,11 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('hospital.urls')),
-    path('', include('doctor.urls')),# Include app-level URLs
+    # Public website at root
+    path('', include('geba.urls')),
+    # Legacy/internal apps under prefixes
+    path('hospital/', include('hospital.urls')),
+    path('doctors/', include('doctor.urls')),
 ]
 
 
