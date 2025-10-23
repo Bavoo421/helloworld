@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Products & Services - Geba Fabricators{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1 class="fw-bold mb-4">Products & Services</h1>
+    {% for cat in categories %}
+    <div class="mb-4">
+      <h3 class="text-primary">{{ cat.title }}</h3>
+      <p class="text-secondary">{{ cat.description }}</p>
+      <div class="row g-4 mt-1">
+        {% for s in cat.services.all %}
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            {% if s.image %}
+              <img src="{{ s.image.url }}" class="card-img-top" alt="{{ s.title }}">
+            {% else %}
+              <img src="{% static 'images/service2.png' %}" class="card-img-top" alt="Service">
+            {% endif %}
+            <div class="card-body">
+              <h5 class="card-title">{{ s.title }}</h5>
+              <p class="card-text">{{ s.short_description }}</p>
+              {% if s.brochure %}
+                <a href="{{ s.brochure.url }}" class="btn btn-outline-secondary btn-sm">Download Brochure</a>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+        {% empty %}
+        <p>No services in this category yet.</p>
+        {% endfor %}
+      </div>
+    </div>
+    {% empty %}
+    <p>No categories yet.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+:root{
+  --bs-primary:#2B4F81; /* Deep Steel Blue */
+  --bs-secondary:#6C757D; /* Metallic Gray */
+  --bs-body-color:#212529; /* Charcoal Black */
+  --bs-body-bg:#F8F9FA; /* Light Gray */
+}
+
+.btn-accent{ background-color:#FF6F00; border-color:#FF6F00; }
+.btn-accent:hover{ background-color:#e56500; border-color:#e56500; }
+
+.navbar .logo{ filter: drop-shadow(0 1px 1px rgba(0,0,0,.15)); }
+
+.hero .btn{ box-shadow:0 .25rem .75rem rgba(0,0,0,.15); }
+
+.footer{ background:#111; }
+.footer h6{ letter-spacing:.04em; }
+
+/* Cards */
+.card-img-top{ object-fit:cover; height:180px; }
+
+/* Counters animation base style */
+.counter-box{ padding:1.5rem; background:#fff; border-radius:.75rem; box-shadow:0 .25rem .75rem rgba(0,0,0,.06); }
