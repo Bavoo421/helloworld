@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'hospital',
     'doctor',
+    'geba',
 ]
 
 MIDDLEWARE = [
@@ -126,6 +127,10 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [
     BASE_DIR / "static",
 ]
+
+# Email (console backend by default; configure SMTP in production)
+EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+DEFAULT_FROM_EMAIL = 'web@geba.co.ke'
 
 
 # Default primary key field type

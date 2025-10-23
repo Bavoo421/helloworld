@@ -1,0 +1,33 @@
+{% extends 'geba/base.html' %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1 class="section-title mb-4">Environment & Safety</h1>
+    <p class="text-secondary">We maintain high standards of environmental awareness and workplace safety in all operations.</p>
+
+    <div class="row g-4 mt-1">
+      <div class="col-md-6">
+        <div class="metal-card p-4 h-100">
+          <h5>Environmental Commitment</h5>
+          <ul class="text-secondary small mb-0">
+            <li>Waste reduction and responsible material sourcing</li>
+            <li>Energy-efficient processes and equipment</li>
+            <li>Compliance with national environmental standards</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="metal-card p-4 h-100">
+          <h5>Workplace Safety</h5>
+          <ul class="text-secondary small mb-0">
+            <li>Regular safety training and PPE usage</li>
+            <li>Equipment maintenance and inspection routines</li>
+            <li>Risk assessments and incident prevention</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

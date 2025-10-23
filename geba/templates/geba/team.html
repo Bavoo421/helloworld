@@ -1,0 +1,33 @@
+{% extends 'geba/base.html' %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1 class="section-title mb-4">Our Team</h1>
+    <p class="text-secondary">Skilled engineers, fabricators, and technicians with certifications and hands-on expertise in industrial projects.</p>
+
+    <div class="row g-4 mt-1">
+      <div class="col-md-6">
+        <div class="metal-card p-4 h-100">
+          <h5>Management</h5>
+          <ul class="text-secondary small mb-0">
+            <li>Managing Director: <strong>George Baiko Burugu</strong></li>
+            <li>Technical Director: <strong>Dipesh Lakhani</strong></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="metal-card p-4 h-100">
+          <h5>Staff Expertise</h5>
+          <ul class="text-secondary small mb-0">
+            <li>Welding and fabrication (MIG/TIG/Stick)</li>
+            <li>Machining and precision fitting</li>
+            <li>Electrical and mechanical assembly</li>
+            <li>Field installation and maintenance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

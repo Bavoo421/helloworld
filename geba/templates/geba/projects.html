@@ -1,0 +1,40 @@
+{% extends 'geba/base.html' %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1 class="section-title mb-4">Projects & Clients</h1>
+    <p class="text-secondary">We have served leading organizations and local enterprises across Kenya.</p>
+
+    <div class="metal-card p-4 mb-4">
+      <h5>Major Clients</h5>
+      <ul class="text-secondary small mb-0">
+        <li>Kenya Pipeline</li>
+        <li>Ministry of Agriculture</li>
+        <li>Eldoret Club</li>
+        <li>Paul’s Bakery</li>
+        <li>Various SMEs and community organizations</li>
+      </ul>
+    </div>
+
+    <h5 class="mt-4">Photo Gallery</h5>
+    <div class="row g-3 mt-1">
+      <div class="col-6 col-md-4">
+        <div class="ratio ratio-4x3 metal-card overflow-hidden">
+          <img src="{% static 'images/hero1.jpg' %}" class="w-100 h-100 object-fit-cover" alt="Gate fabrication">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="ratio ratio-4x3 metal-card overflow-hidden">
+          <img src="{% static 'images/hero2.jpg' %}" class="w-100 h-100 object-fit-cover" alt="Staircase works">
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="ratio ratio-4x3 metal-card overflow-hidden">
+          <img src="{% static 'images/hero3.jpg' %}" class="w-100 h-100 object-fit-cover" alt="Gym bench">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
