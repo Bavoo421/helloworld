@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}About Us - Geba Fabricators{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1 class="fw-bold mb-4">About Us</h1>
+    <p class="lead">{{ settings.about_overview|default:"GEBA is a professional engineering, fabrication, and machinery company based in Kenya." }}</p>
+
+    <div class="row g-4 mt-2">
+      <div class="col-md-6">
+        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+          <h5 class="text-secondary text-uppercase">Vision</h5>
+          <p class="mb-0">{{ settings.vision|default:"To be a leader in engineering excellence across Africa." }}</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+          <h5 class="text-secondary text-uppercase">Mission</h5>
+          <p class="mb-0">{{ settings.mission|default:"Deliver quality, safe, and innovative solutions for our clients." }}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5">
+      <h3 class="fw-bold">Key Clients & Partners</h3>
+      <ul class="list-inline mt-3">
+        <li class="list-inline-item badge text-bg-secondary me-2 mb-2">Kenya Pipeline</li>
+        <li class="list-inline-item badge text-bg-secondary me-2 mb-2">Ministry of Agriculture</li>
+        <li class="list-inline-item badge text-bg-secondary me-2 mb-2">Eldoret Club</li>
+        <li class="list-inline-item badge text-bg-secondary me-2 mb-2">County Governments</li>
+        <li class="list-inline-item badge text-bg-secondary me-2 mb-2">Manufacturing SMEs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{% endblock %}

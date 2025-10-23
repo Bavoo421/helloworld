@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9aa7b2"/>
+      <stop offset="1" stop-color="#6C757D"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized G with gear -->
+  <g transform="translate(0,0)">
+    <circle cx="18" cy="20" r="14" stroke="url(#metal)" stroke-width="4" fill="none"/>
+    <path d="M28 22h-9v-4h13" stroke="#FF6F00" stroke-width="4" stroke-linecap="round"/>
+    <!-- simple gear teeth -->
+    <g fill="url(#metal)">
+      <rect x="17" y="2" width="2" height="6" rx="1"/>
+      <rect x="17" y="32" width="2" height="6" rx="1"/>
+      <rect x="2" y="19" width="6" height="2" rx="1"/>
+      <rect x="28" y="19" width="6" height="2" rx="1"/>
+    </g>
+  </g>
+  <!-- GEBA text -->
+  <g font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="22" fill="url(#metal)" transform="translate(44,8)">
+    <text x="0" y="18">GEBA</text>
+  </g>
+  <g font-family="Montserrat, Arial, sans-serif" font-weight="600" font-size="9" fill="#2B4F81" transform="translate(44,28)">
+    <text>Fabricators • Innovators • Engineers</text>
+  </g>
+</svg>

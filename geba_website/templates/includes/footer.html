@@ -1,0 +1,41 @@
+{% load static %}
+<footer class="footer mt-5 pt-5 pb-4 bg-dark text-light">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <img src="{% static 'images/geba-logo.svg' %}" alt="GEBA" height="28">
+          <h5 class="m-0">Geba Fabricators, Innovators & Engineering Ltd</h5>
+        </div>
+        <p class="text-secondary small mb-2">{{ settings.tagline|default:"Fabricators • Innovators • Engineers" }}</p>
+        <p class="small">"{{ settings.hero_slogan|default:"Quality Works Assured, Your Satisfaction is Guaranteed." }}"</p>
+      </div>
+      <div class="col-md-4">
+        <h6 class="text-uppercase text-secondary">Quick Links</h6>
+        <ul class="list-unstyled small">
+          <li><a class="link-light text-decoration-none" href="/about/">About</a></li>
+          <li><a class="link-light text-decoration-none" href="/services/">Products & Services</a></li>
+          <li><a class="link-light text-decoration-none" href="/projects/">Projects</a></li>
+          <li><a class="link-light text-decoration-none" href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-uppercase text-secondary">Contact</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><strong>Phone:</strong> {{ settings.phone|default:"+254 721 515 455" }}</li>
+          <li class="mb-1"><strong>Email:</strong> {{ settings.email|default:"gebafablimited@gmail.com" }}</li>
+          <li><strong>Address:</strong> {{ settings.address|default:"MAPA House, Kiambu Town, Nairobi, Kenya" }}</li>
+        </ul>
+        <div class="d-flex gap-2 mt-2">
+          <a href="#" class="btn btn-sm btn-outline-light">LinkedIn</a>
+          <a href="#" class="btn btn-sm btn-outline-light">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-secondary mt-4">
+    <div class="d-flex justify-content-between small text-secondary">
+      <div>© {% now 'Y' %} GEBA. All rights reserved.</div>
+      <div>Built with Django & Bootstrap 5</div>
+    </div>
+  </div>
+</footer>
